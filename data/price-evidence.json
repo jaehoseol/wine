@@ -828,6 +828,470 @@
     }
    ],
    "where_basis": "도토리와인 최근 12개월: 이마트"
+  },
+  "b26": {
+   "dailyshot": [
+    {
+     "item": 3712,
+     "price": 29000,
+     "seller_note": "바틀샵"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 530,
+     "name": "Catena 까테나 말벡 Catena Malbec",
+     "avg": 27400,
+     "min": 20930,
+     "max": 36900,
+     "recent_12m": [
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 33300,
+       "sale": false
+      },
+      {
+       "date": "2026-07-06",
+       "seller": "코스트코",
+       "price": 22490,
+       "sale": true
+      },
+      {
+       "date": "2026-07-05",
+       "seller": "코스트코",
+       "price": 26990,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 140651
+   },
+   "where_basis": "도토리와인 최근 12개월: 이마트, 코스트코 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b27": {
+   "dailyshot": [
+    {
+     "item": 3700,
+     "price": 49900,
+     "seller_note": "바틀샵"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 358,
+     "name": "Antinori 빌라 안티노리 끼안티 클라시코 리제르바 Antinori Villa Antinori Chianti Classico Riserva",
+     "avg": 33130,
+     "min": 24720,
+     "max": 49800,
+     "recent_12m": [
+      {
+       "date": "2026-08-01",
+       "seller": "세븐일레븐",
+       "price": 31920,
+       "sale": true
+      },
+      {
+       "date": "2026-07-31",
+       "seller": "세븐일레븐",
+       "price": 39900,
+       "sale": false
+      },
+      {
+       "date": "2026-01-20",
+       "seller": "GS25",
+       "price": 34500,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 158491
+   },
+   "where_basis": "도토리와인 최근 12개월: GS25, 세븐일레븐 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b28": {
+   "dailyshot": [
+    {
+     "item": 4873,
+     "price": 19800,
+     "seller_note": "동네 마트"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 59,
+     "name": "Trapiche 트라피체 오크 캐스크 말벡 Trapiche Oak Cask Malbec",
+     "avg": 15930,
+     "min": 13000,
+     "max": 18900,
+     "recent_12m": [
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 15120,
+       "sale": false
+      },
+      {
+       "date": "2026-01-19",
+       "seller": "이마트",
+       "price": 15800,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 137443
+   },
+   "where_basis": "도토리와인 최근 12개월: 이마트 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b29": {
+   "dailyshot": [
+    {
+     "item": 24244,
+     "price": 18000,
+     "seller_note": "바틀샵"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 553,
+     "name": "Barefoot 베어풋 까베르네 소비뇽 Barefoot Cabernet Sauvignon",
+     "avg": 11620,
+     "min": 8720,
+     "max": 16900,
+     "recent_12m": [
+      {
+       "date": "2026-08-01",
+       "seller": "세븐일레븐",
+       "price": 13520,
+       "sale": true
+      },
+      {
+       "date": "2026-07-31",
+       "seller": "세븐일레븐",
+       "price": 16900,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 150881
+   },
+   "where_basis": "도토리와인 최근 12개월: 세븐일레븐 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b30": {
+   "dailyshot": [
+    {
+     "item": 9626,
+     "price": 29900,
+     "seller_note": "바틀샵"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 960,
+     "name": "Josh Cellars 조쉬 레거시 레드 Josh Cellars Legacy Red",
+     "avg": 41880,
+     "min": 23840,
+     "max": 80000,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 23840,
+       "sale": true
+      },
+      {
+       "date": "2026-11-11",
+       "seller": "이마트",
+       "price": 29800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-12",
+       "seller": "GS25",
+       "price": 39900,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 181939
+   },
+   "where_basis": "도토리와인 최근 12개월: GS25, 이마트 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b31": {
+   "dailyshot": [
+    {
+     "item": 5033,
+     "price": 34900,
+     "seller_note": "바틀샵"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 76,
+     "name": "San Pedro 1865 셀렉티드 빈야드 까베르네쇼비뇽 1865 Selected Vineyards Cabernet Sauvignon",
+     "avg": 32500,
+     "min": 22000,
+     "max": 50000,
+     "recent_12m": [
+      {
+       "date": "2026-10-27",
+       "seller": "트레이더스",
+       "price": 28980,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 30900,
+       "sale": false
+      },
+      {
+       "date": "2026-10-21",
+       "seller": "코스트코",
+       "price": 28490,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "세븐일레븐",
+       "price": 31920,
+       "sale": true
+      },
+      {
+       "date": "2026-07-31",
+       "seller": "세븐일레븐",
+       "price": 39900,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 137426
+   },
+   "where_basis": "도토리와인 최근 12개월: 세븐일레븐, 코스트코, 트레이더스 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b32": {
+   "dailyshot": [
+    {
+     "item": 5842,
+     "price": 42900,
+     "list_price": 54900,
+     "seller_note": "국밥쟁이 강남역점"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1029,
+     "name": "Mollydooker 몰리두커 더 복서 쉬라즈 Mollydooker The Boxer Shiraz",
+     "avg": 41940,
+     "min": 30000,
+     "max": 57200,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 31840,
+       "sale": true
+      },
+      {
+       "date": "2026-11-11",
+       "seller": "이마트",
+       "price": 39800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-31",
+       "seller": "트레이더스",
+       "price": 37980,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 42000,
+       "sale": false
+      },
+      {
+       "date": "2026-08-22",
+       "seller": "기타",
+       "price": 47000,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "세븐일레븐",
+       "price": 37440,
+       "sale": true
+      },
+      {
+       "date": "2026-07-31",
+       "seller": "세븐일레븐",
+       "price": 46800,
+       "sale": false
+      },
+      {
+       "date": "2026-04-04",
+       "seller": "롯데마트",
+       "price": 36900,
+       "sale": false
+      },
+      {
+       "date": "2026-02-28",
+       "seller": "이마트",
+       "price": 48800,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 155145
+   },
+   "where_basis": "도토리와인 최근 12개월: 롯데마트, 세븐일레븐, 이마트, 트레이더스 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b33": {
+   "dailyshot": [
+    {
+     "item": 4100,
+     "price": 44000,
+     "seller_note": "바틀샵"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 319,
+     "name": "Duckhorn 덕혼 디코이 까베르네 소비뇽 Duckhorn Decoy Cabernet Sauvignon",
+     "avg": 38890,
+     "min": 23920,
+     "max": 55000,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 34240,
+       "sale": true
+      },
+      {
+       "date": "2026-11-11",
+       "seller": "이마트",
+       "price": 42800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 41800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-12",
+       "seller": "GS25",
+       "price": 41500,
+       "sale": false
+      },
+      {
+       "date": "2026-01-03",
+       "seller": "이마트",
+       "price": 49800,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 156743
+   },
+   "where_basis": "도토리와인 최근 12개월: GS25, 이마트 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b34": {
+   "dailyshot": [
+    {
+     "item": 5246,
+     "price": 27000,
+     "seller_note": "바틀샵"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 68,
+     "name": "Santero 산테로 피노 샤도네이 스푸만테 Santero Pinot Chardonnay Brut",
+     "avg": 15910,
+     "min": 13490,
+     "max": 24900,
+     "recent_12m": [
+      {
+       "date": "2026-08-03",
+       "seller": "코스트코",
+       "price": 13990,
+       "sale": true
+      },
+      {
+       "date": "2026-08-02",
+       "seller": "코스트코",
+       "price": 16990,
+       "sale": false
+      },
+      {
+       "date": "2025-12-22",
+       "seller": "코스트코",
+       "price": 13590,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 146865
+   },
+   "where_basis": "도토리와인 최근 12개월: 코스트코 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
+  },
+  "b35": {
+   "dailyshot": [
+    {
+     "item": "pickup/6205",
+     "price": 26900,
+     "list_price": 40900,
+     "seller_note": "국밥쟁이 강남역점"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1412,
+     "name": "Chateau d'Esclans 샤또 데스끌랑 위스퍼링 엔젤 Chateau d'Esclans Whispering Angel Rose",
+     "avg": 27890,
+     "min": 24790,
+     "max": 30990,
+     "recent_12m": [
+      {
+       "date": "2026-05-29",
+       "seller": "코스트코",
+       "price": 24790,
+       "sale": true
+      },
+      {
+       "date": "2026-05-28",
+       "seller": "코스트코",
+       "price": 30990,
+       "sale": false
+      }
+     ]
+    }
+   ],
+   "wine21": {
+    "idx": 153508
+   },
+   "where_basis": "도토리와인 최근 12개월: 코스트코 / 데일리샷은 대표 판매처 1곳(체인 아님)이라 where 에 쓰지 않음"
   }
  }
 }
