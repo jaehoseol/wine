@@ -9,8 +9,10 @@
   - `main.js` 부트스트랩·이벤트 / `render.js` 화면 렌더 / `wires.js` 연결선
   - `state.js` 화면 상태 / `sort.js` 일치 우선 정렬(순수 함수)
   - `store.js` 데이터 로드·저장 (저장 방식 교체 지점) / `schema.js` 허용 값·검증
-  - `dom.js` 안전한 DOM 헬퍼 (`innerHTML` 미사용) / `icons.js` / `modal.js`
-- `wines.json`: 초보자용(24종) + 애호가용(24종) 와인 데이터
+  - `dom.js` 안전한 DOM 헬퍼 (`innerHTML` 미사용) / `icons.js`
+- `wines.json`: 사이트에 표시되는 와인 데이터 (초보자용 `b*`, 애호가용 `e*`)
+- `data/`: 가격·판매처 검증용 자료 (사이트가 읽지 않음, 아래 "검증 자료" 참고)
+- `scripts/validate-wines.mjs`: `wines.json` 검증
 
 로컬 실행: `python3 -m http.server` 후 http://localhost:8000 (ES Modules 는 `file://` 로 열 수 없습니다)
 
@@ -26,5 +28,17 @@
 3. `main` 에 머지되면 Vercel 이 자동 배포합니다.
 
 ### 주간 자동 추가
-Claude Code 스케줄 작업이 매주 수요일 저녁에 와인 1종을 조사해 PR 을 만들고, 위 검증을 통과하면 자동 머지합니다.
+Claude Code 스케줄 작업이 매주 목요일 저녁(KST)에 와인 1종을 조사해 PR 을 만들고, 위 검증을 통과하면 자동 머지합니다.
 문제가 있는 와인이 들어가면 해당 머지 커밋을 revert 하면 됩니다.
+
+## 🔎 검증 자료 (`data/`)
+사이트 동작에는 쓰이지 않고, 가격·판매처를 검증하고 후보를 찾을 때만 씁니다.
+
+- `data/price-evidence.json`: `wines.json` 의 가격·판매처를 검증할 때 **직접 열어서 확인한** 값.
+  - `dailyshot`: 데일리샷 상품 번호와 대표 판매처 1곳의 가격 (정가/할인가 구분)
+  - `idataground`: 도토리와인 상품 번호와 평균·최저·최고가, 최근 12개월 등록 행(확인일·판매처·가격)
+  - 판매처(`where`)는 최근 12개월 행에 나온 체인만 근거로 인정합니다.
+- `data/idataground-index.json`: [도토리와인](https://idataground.com) 상품 번호와 **상품명만** 모은 색인(가격 없음).
+  주간 작업이 상품 페이지(`https://idataground.com/wine/<번호>`)를 바로 찾는 데 씁니다.
+  도토리와인의 가격은 사용자 등록값이므로 이 저장소에 복제하지 않고, 필요할 때 상품 페이지를 직접 확인합니다.
+  색인은 한 번에 훑어 만든 것이라 이후에 등록된 상품은 빠져 있을 수 있습니다.

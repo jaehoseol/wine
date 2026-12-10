@@ -1,0 +1,812 @@
+{
+ "_note": "wines.json 가격·판매처를 검증할 때 직접 열어서 확인한 값. dailyshot 은 대표 판매처 1곳의 값이고, idataground 는 사용자 등록값(최근 12개월 행만 recent_12m 에 기록). 판매처 확인은 recent_12m 의 seller 로만 한다. 빈티지·라벨이 다른 상품과 섞이지 않았는지는 name 으로 대조한다.",
+ "checked": "2026-12-10",
+ "wines": {
+  "b1": {
+   "dailyshot": [
+    {
+     "item": 3988,
+     "price": 24000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 46,
+     "name": "Baron Philippe de Rothschild 무똥 까데 레드 Mouton Cadet Mouton Cadet Bordeaux Rouge",
+     "avg": 25810,
+     "min": 15920,
+     "max": 49000,
+     "recent_12m": []
+    }
+   ]
+  },
+  "b2": {
+   "idataground": [
+    {
+     "wine_id": 1075,
+     "name": "Chateau Larose-Trintaudon 샤또 라로즈 트랑토돈 오 메독 Chateau Larose-Trintaudon Haut-Medoc",
+     "avg": 44800,
+     "min": 39800,
+     "max": 49800,
+     "recent_12m": []
+    }
+   ]
+  },
+  "b3": {
+   "dailyshot": [
+    {
+     "item": 16900,
+     "price": 122900
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 545,
+     "name": "Chateau Talbot 샤또 딸보 Chateau Talbot Saint-Julien",
+     "avg": 116460,
+     "min": 79900,
+     "max": 171000,
+     "recent_12m": [
+      {
+       "date": "2026-11-13",
+       "seller": "이마트",
+       "price": 109600,
+       "sale": false
+      },
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 89920,
+       "sale": false
+      },
+      {
+       "date": "2026-10-31",
+       "seller": "트레이더스",
+       "price": 124800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 110000,
+       "sale": false
+      },
+      {
+       "date": "2026-08-05",
+       "seller": "이마트",
+       "price": 99800,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 171000,
+       "sale": false
+      },
+      {
+       "date": "2026-01-31",
+       "seller": "이마트",
+       "price": 139800,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b4": {
+   "dailyshot": [
+    {
+     "item": 7971,
+     "price": 29900
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1955,
+     "name": "Chateau Mont Perat 샤또 몽페라 루즈 Chateau Mont Perat Rouge",
+     "avg": 26800,
+     "min": 26800,
+     "max": 26800,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 26800,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b6": {
+   "dailyshot": [
+    {
+     "item": 3680,
+     "price": 44900,
+     "list_price": 55000
+    }
+   ]
+  },
+  "b7": {
+   "dailyshot": [
+    {
+     "item": 11977,
+     "price": 27900
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 137,
+     "name": "E. Guigal 이기갈 꼬드 뒤 론 루즈 E. Guigal Côtes-Du-Rhône Rouge",
+     "avg": 24070,
+     "min": 15840,
+     "max": 35000,
+     "recent_12m": [
+      {
+       "date": "2026-10-27",
+       "seller": "트레이더스",
+       "price": 26980,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 29520,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b9": {
+   "dailyshot": [
+    {
+     "item": 11944,
+     "price": 9900,
+     "list_price": 14900,
+     "seller_note": "CU"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 12,
+     "name": "Concha y Toro 까시에로 델 디아블로 리제르바 까베르네쇼비뇽 Casillero del Diablo Reserva Cabernet Sauvignon",
+     "avg": 10800,
+     "min": 7920,
+     "max": 14900,
+     "recent_12m": [
+      {
+       "date": "2026-12-07",
+       "seller": "코스트코",
+       "price": 8990,
+       "sale": true
+      },
+      {
+       "date": "2026-12-06",
+       "seller": "코스트코",
+       "price": 11490,
+       "sale": false
+      },
+      {
+       "date": "2026-06-26",
+       "seller": "코스트코",
+       "price": 9490,
+       "sale": true
+      },
+      {
+       "date": "2026-04-16",
+       "seller": "코스트코",
+       "price": 9190,
+       "sale": true
+      }
+     ]
+    }
+   ]
+  },
+  "b10": {
+   "dailyshot": [
+    {
+     "item": 4390,
+     "price": 36900,
+     "list_price": 39900,
+     "seller_note": "CU"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 74,
+     "name": "Montes 몬테스 알파 까베르네 소비뇽 Montes Alpha Cabernet Sauvignon",
+     "avg": 30410,
+     "min": 23200,
+     "max": 50000,
+     "recent_12m": [
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 27000,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b11": {
+   "dailyshot": [
+    {
+     "item": 4028,
+     "price": 13500,
+     "list_price": 17000,
+     "seller_note": "CU"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 2,
+     "name": "Yellow Tail 옐로우테일 쉬라즈 Yellow Tail Shiraz",
+     "avg": 12660,
+     "min": 9990,
+     "max": 17000,
+     "recent_12m": [
+      {
+       "date": "2026-11-23",
+       "seller": "코스트코",
+       "price": 9990,
+       "sale": true
+      },
+      {
+       "date": "2026-11-22",
+       "seller": "코스트코",
+       "price": 12990,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 14000,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 14220,
+       "sale": false
+      },
+      {
+       "date": "2025-12-22",
+       "seller": "코스트코",
+       "price": 10390,
+       "sale": true
+      }
+     ]
+    }
+   ]
+  },
+  "b12": {
+   "dailyshot": [
+    {
+     "item": 3682,
+     "price": 49900,
+     "list_price": 60000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1215,
+     "name": "Louis Jadot 루이자도 샤블리 Louis Jadot Chablis",
+     "avg": 64080,
+     "min": 29600,
+     "max": 234000,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 42700,
+       "sale": true
+      },
+      {
+       "date": "2026-11-11",
+       "seller": "이마트",
+       "price": 61000,
+       "sale": false
+      },
+      {
+       "date": "2026-10-27",
+       "seller": "트레이더스",
+       "price": 49980,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 43800,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 234000,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b14": {
+   "dailyshot": [
+    {
+     "item": 5470,
+     "price": 73000
+    }
+   ]
+  },
+  "b15": {
+   "dailyshot": [
+    {
+     "item": 5274,
+     "price": 45000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1686,
+     "name": "Trimbach 트림바크 리슬링 Trimbach Riesling",
+     "avg": 32800,
+     "min": 32800,
+     "max": 32800,
+     "recent_12m": [
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 32800,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b16": {
+   "dailyshot": [
+    {
+     "item": 4114,
+     "price": 29000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 631,
+     "name": "Russian Jack 러시안 잭 쇼비뇽 블랑 Russian Jack Sauvignon Blanc",
+     "avg": 24360,
+     "min": 22000,
+     "max": 29000,
+     "recent_12m": [
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 22000,
+       "sale": false
+      },
+      {
+       "date": "2026-06-02",
+       "seller": "와인앤모어",
+       "price": 24800,
+       "sale": false
+      },
+      {
+       "date": "2026-05-22",
+       "seller": "기타",
+       "price": 29000,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b18": {
+   "dailyshot": [
+    {
+     "item": 5249,
+     "price": 34000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 65,
+     "name": "Kendall-Jackson 켄달잭슨 빈트너스 리저브 샤도네이 Kendall Jackson Vintner's Reserve Chardonnay",
+     "avg": 31320,
+     "min": 25990,
+     "max": 56000,
+     "recent_12m": [
+      {
+       "date": "2026-11-30",
+       "seller": "코스트코",
+       "price": 28990,
+       "sale": true
+      },
+      {
+       "date": "2026-11-29",
+       "seller": "코스트코",
+       "price": 33990,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 35800,
+       "sale": false
+      },
+      {
+       "date": "2026-08-10",
+       "seller": "코스트코",
+       "price": 28890,
+       "sale": true
+      },
+      {
+       "date": "2026-01-01",
+       "seller": "코스트코",
+       "price": 27190,
+       "sale": true
+      }
+     ]
+    }
+   ]
+  },
+  "b19": {
+   "dailyshot": [
+    {
+     "item": 4216,
+     "price": 61900
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1256,
+     "name": "Moet & Chandon 모엣 샹동 임페리얼 브뤼 샴페인 Moet & Chandon Imperial Brut Champagne N.V.",
+     "avg": 72290,
+     "min": 61900,
+     "max": 95800,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 67060,
+       "sale": true
+      },
+      {
+       "date": "2026-11-11",
+       "seller": "이마트",
+       "price": 95800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-27",
+       "seller": "트레이더스",
+       "price": 69800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 62000,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 87120,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "b20": {
+   "dailyshot": [
+    {
+     "item": 5235,
+     "price": 39000
+    }
+   ]
+  },
+  "b21": {
+   "dailyshot": [
+    {
+     "item": 16925,
+     "price": 28900,
+     "list_price": 39000,
+     "seller_note": "해외직구 판매처"
+    }
+   ]
+  },
+  "b22": {
+   "dailyshot": [
+    {
+     "item": 5217,
+     "price": 23900,
+     "list_price": 29000,
+     "seller_note": "이마트24"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 359,
+     "name": "Villa M 빌라 엠 Villa M",
+     "avg": 21640,
+     "min": 15920,
+     "max": 29900,
+     "recent_12m": []
+    }
+   ]
+  },
+  "b23": {
+   "dailyshot": [
+    {
+     "item": 24512,
+     "price": 19800
+    }
+   ]
+  },
+  "b24": {
+   "dailyshot": [
+    {
+     "item": 11534,
+     "price": 25000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 930,
+     "name": "Beringer 베린저 메인 앤 바인 화이트 진판델 Beringer Main & Vine White Zinfandel",
+     "avg": 21800,
+     "min": 21800,
+     "max": 21800,
+     "recent_12m": []
+    }
+   ]
+  },
+  "b25": {
+   "dailyshot": [
+    {
+     "item": 5218,
+     "price": 14800,
+     "seller_note": "와인앤모어"
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 96,
+     "name": "Canti 칸티 모스카토 다스티 Canti Moscato d'Asti",
+     "avg": 13150,
+     "min": 11840,
+     "max": 14800,
+     "recent_12m": [
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 13500,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "e1": {
+   "dailyshot": [
+    {
+     "item": 11613,
+     "price": 235000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1360,
+     "name": "Chateau Lynch-Bages 샤또 린치 바쥬 Chateau Lynch-Bages Pauillac",
+     "avg": 225100,
+     "min": 182990,
+     "max": 295200,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 198400,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 218000,
+       "sale": false
+      },
+      {
+       "date": "2026-10-21",
+       "seller": "코스트코",
+       "price": 182990,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 295200,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "e2": {
+   "dailyshot": [
+    {
+     "item": 11756,
+     "price": 125000
+    }
+   ]
+  },
+  "e4": {
+   "dailyshot": [
+    {
+     "item": 27792,
+     "price": 469000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1909,
+     "name": "Chateau Canon 샤또 까농 Chateau Canon",
+     "avg": 298000,
+     "min": 298000,
+     "max": 298000,
+     "recent_12m": [
+      {
+       "date": "2026-11-13",
+       "seller": "이마트",
+       "price": 298000,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "dailyshot": [
+    {
+     "item": 3752,
+     "price": 58300,
+     "list_price": 69300
+    },
+    {
+     "item": 10169,
+     "price": 62000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 268,
+     "name": "Textbook 텍스트북 까베르네 소비뇽 Textbook Cabernet Sauvignon",
+     "avg": 53580,
+     "min": 38960,
+     "max": 69900,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 51200,
+       "sale": true
+      },
+      {
+       "date": "2026-11-11",
+       "seller": "이마트",
+       "price": 64000,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 59000,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "세븐일레븐",
+       "price": 49920,
+       "sale": true
+      },
+      {
+       "date": "2026-07-31",
+       "seller": "세븐일레븐",
+       "price": 62400,
+       "sale": false
+      },
+      {
+       "date": "2026-02-21",
+       "seller": "세븐일레븐",
+       "price": 40800,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "dailyshot": [
+    {
+     "item": 15966,
+     "price": 270000
+    }
+   ]
+  },
+  "e18": {
+   "dailyshot": [
+    {
+     "item": 4749,
+     "price": 146900,
+     "list_price": 209000
+    },
+    {
+     "item": 22063,
+     "price": 185000
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1283,
+     "name": "Far Niente 파 니엔테 샤도네이 Far Niente Chardonnay",
+     "avg": 159420,
+     "min": 126900,
+     "max": 189000,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 149800,
+       "sale": false
+      },
+      {
+       "date": "2026-10-25",
+       "seller": "기타",
+       "price": 145000,
+       "sale": false
+      },
+      {
+       "date": "2026-08-01",
+       "seller": "이마트",
+       "price": 189000,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "dailyshot": [
+    {
+     "item": 30969,
+     "price": 90000
+    }
+   ]
+  },
+  "e23": {
+   "dailyshot": [
+    {
+     "item": 38549,
+     "price": 92900
+    }
+   ],
+   "idataground": [
+    {
+     "wine_id": 1891,
+     "name": "Chateau Suduiraut 샤또 쉬뒤로 Chateau Suduiraut",
+     "avg": 99900,
+     "min": 99900,
+     "max": 99900,
+     "recent_12m": [
+      {
+       "date": "2026-11-12",
+       "seller": "이마트",
+       "price": 99900,
+       "sale": false
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
