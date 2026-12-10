@@ -15,8 +15,16 @@
 로컬 실행: `python3 -m http.server` 후 http://localhost:8000 (ES Modules 는 `file://` 로 열 수 없습니다)
 
 ## ➕ 와인 데이터 추가/수정 방법
-1. **웹 UI에서 직접 추가 후 내보내기:**
-   - 우측 상단 `+ 와인 추가` 버튼으로 새 와인을 등록한 뒤 `wines.json 다운로드`를 클릭해 기존 `wines.json` 파일에 덮어씁니다.
-2. **직접 JSON 편집:**
-   - `wines.json` 배열에 동일한 스키마(`level`, `type`, `grape`, `region`, `food`, `mood`, `budget` 등)로 객체를 추가하고 `git push` 하면 자동 배포됩니다.
+와인은 **`wines.json` 을 커밋하는 방식으로만** 추가합니다. (브라우저에서 추가하는 UI는 없습니다)
 
+1. `wines.json` 배열 **끝에** 동일한 스키마의 객체를 추가합니다.
+   (`id`, `level`, `name`, `en`, `type`, `grape`, `region`, `food`, `mood`, `budget`, `price`, `note`, `where`)
+   - `type` / `food` / `mood` / `budget` / `level` 은 `js/schema.js` 의 허용 값만 쓸 수 있습니다.
+   - id 는 초보자용 `b<번호>`, 애호가용 `e<번호>` 로 이어서 붙입니다.
+2. 검증: `node scripts/validate-wines.mjs --against origin/main`
+   (스키마, 이름/영문명 중복, "기존 항목 불변 + 끝에 1종 추가" 를 확인합니다)
+3. `main` 에 머지되면 Vercel 이 자동 배포합니다.
+
+### 주간 자동 추가
+Claude Code 스케줄 작업이 매주 수요일 저녁에 와인 1종을 조사해 PR 을 만들고, 위 검증을 통과하면 자동 머지합니다.
+문제가 있는 와인이 들어가면 해당 머지 커밋을 revert 하면 됩니다.

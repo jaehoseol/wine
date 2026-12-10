@@ -1,8 +1,7 @@
-import { loadWines, getLoadWarnings, downloadJson } from './store.js';
+import { loadWines, getLoadWarnings } from './store.js';
 import { state, resetSelection } from './state.js';
 import { render, clearSelection } from './render.js';
 import { drawWires } from './wires.js';
-import { setupModal } from './modal.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -23,7 +22,6 @@ function bindEvents() {
   });
 
   $('btn-reset').addEventListener('click', clearSelection);
-  $('btn-download-json').addEventListener('click', downloadJson);
 
   // 모바일 전용 컨트롤
   $('btn-toggle-filters').addEventListener('click', () => {
@@ -40,7 +38,6 @@ function bindEvents() {
   });
 
   window.addEventListener('resize', () => requestAnimationFrame(drawWires));
-  setupModal(render);
 }
 
 async function init() {
