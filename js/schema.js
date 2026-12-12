@@ -20,9 +20,32 @@ const TEXT_FIELDS = {
 
 const ID_PATTERN = /^[A-Za-z0-9_-]{1,40}$/;
 
+// 출처 링크: 표시 이름 → 허용 호스트. 이 목록에 없는 주소는 카드에 그리지 않는다.
+export const SOURCE_HOSTS = {
+  '데일리샷': 'dailyshot.co',
+  'wine21': 'www.wine21.com',
+  '도토리와인': 'idataground.com',
+};
+export const MAX_SOURCES = 4;
+const MAX_URL_LENGTH = 300;
+
+/** 출처 하나를 검증한다. 통과하면 정규화된 { name, url } 을, 아니면 null 을 돌려준다. */
+function validateSource(raw) {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const { name, url } = raw;
+  if (typeof name !== 'string' || !Object.hasOwn(SOURCE_HOSTS, name)) return null;
+  if (typeof url !== 'string' || url.length > MAX_URL_LENGTH) return null;
+  let u;
+  try { u = new URL(url); } catch { return null; }
+  if (u.protocol !== 'https:' || u.hostname !== SOURCE_HOSTS[name]) return null;
+  if (u.username || u.password || u.port) return null;
+  return { name, url: u.href };
+}
+
 /**
  * 와인 객체 하나를 검증하고 정리된 사본을 돌려준다.
  * 실패하면 { ok: false, error } 를 돌려준다. (원본은 수정하지 않는다)
+ * 출처(sources)는 선택 항목이다. 잘못된 출처는 와인을 제외하는 대신 버리고 warnings 로 알린다.
  */
 export function validateWine(raw) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
@@ -46,23 +69,42 @@ export function validateWine(raw) {
     if (t.length > max) return { ok: false, error: `${key} 는 ${max}자 이하여야 합니다.` };
     wine[key] = t;
   }
-  return { ok: true, wine };
+
+  const warnings = [];
+  wine.sources = [];
+  if (raw.sources !== undefined) {
+    if (!Array.isArray(raw.sources)) {
+      warnings.push(`${raw.id}: sources 는 배열이어야 합니다.`);
+    } else {
+      if (raw.sources.length > MAX_SOURCES) warnings.push(`${raw.id}: 출처는 ${MAX_SOURCES}개까지만 허용합니다.`);
+      for (const s of raw.sources.slice(0, MAX_SOURCES)) {
+        const v = validateSource(s);
+        if (!v) warnings.push(`${raw.id}: 허용되지 않은 출처를 버렸습니다.`);
+        else if (wine.sources.some(x => x.url === v.url)) warnings.push(`${raw.id}: 중복 출처를 버렸습니다.`);
+        else wine.sources.push(v);
+      }
+    }
+  }
+  return { ok: true, wine, warnings };
 }
 
 /**
  * 와인 배열을 검증한다. 잘못된 항목과 중복 id는 건너뛰고 사유를 모아 돌려준다.
+ * (errors: 제외된 와인, warnings: 와인은 남기되 버려진 출처)
  */
 export function validateWines(list) {
-  if (!Array.isArray(list)) return { wines: [], errors: ['최상위 값이 배열이 아닙니다.'] };
+  if (!Array.isArray(list)) return { wines: [], errors: ['최상위 값이 배열이 아닙니다.'], warnings: [] };
   const wines = [];
   const errors = [];
+  const warnings = [];
   const seen = new Set();
   list.forEach((raw, i) => {
     const r = validateWine(raw);
     if (!r.ok) { errors.push(`#${i}: ${r.error}`); return; }
     if (seen.has(r.wine.id)) { errors.push(`#${i}: 중복 id (${r.wine.id})`); return; }
     seen.add(r.wine.id);
+    warnings.push(...r.warnings);
     wines.push(r.wine);
   });
-  return { wines, errors };
+  return { wines, errors, warnings };
 }

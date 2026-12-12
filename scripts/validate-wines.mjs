@@ -28,8 +28,9 @@ function parseFile(text, label) {
 
 const current = parseFile(readFileSync(path.join(root, 'wines.json'), 'utf8'), 'wines.json');
 if (current) {
-  const { wines, errors } = validateWines(current);
+  const { wines, errors, warnings } = validateWines(current);
   errors.forEach(e => fail(`스키마: ${e}`));
+  warnings.forEach(e => fail(`출처: ${e}`));   // 런타임은 잘못된 출처를 버리지만, 게이트는 실패시킨다
   if (wines.length !== current.length) fail('스키마 검증을 통과하지 못한 항목이 있습니다.');
 
   // 이름 / 영문명 중복 (표기 차이 무시)
@@ -67,6 +68,7 @@ if (current) {
         if (!new RegExp(`^${prefix}\\d+$`).test(w.id)) fail(`${w.id}: id 는 ${prefix}<숫자> 형식이어야 합니다.`);
         for (const key of ['en', 'price', 'where']) if (!w[key]) fail(`${w.id}: ${key} 가 비어 있습니다.`);
         if (w.price && !/\d/.test(w.price)) fail(`${w.id}: price 에 숫자가 없습니다.`);
+        if (!Array.isArray(w.sources) || w.sources.length < 1) fail(`${w.id}: 직접 확인한 출처(sources)가 1개 이상 필요합니다.`);
       }
       if (!problems.length) console.log(`추가: ${added.map(w => `${w.id} ${w.name}`).join(', ')}`);
     }

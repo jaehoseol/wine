@@ -12,7 +12,13 @@
     "budget": "1~2만 원대",
     "price": "19,000~25,000원",
     "note": "전 세계 보르도 입문 1위. 과실미와 부드러운 탄닌이 균형 잡힌 클래식 스타일.",
-    "where": ""
+    "where": "",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3988"
+      }
+    ]
   },
   {
     "id": "b3",
@@ -27,7 +33,17 @@
     "budget": "5만 원 이상",
     "price": "90,000~140,000원",
     "note": "보르도 메독 4등급 그랑크뤼. 한국인이 가장 사랑하는 선물·기념일 치트키.",
-    "where": "이마트, 트레이더스"
+    "where": "이마트, 트레이더스",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/16900"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/545"
+      }
+    ]
   },
   {
     "id": "b4",
@@ -42,7 +58,17 @@
     "budget": "3~4만 원대",
     "price": "26,000~36,000원",
     "note": "만화 <신의 물방울> 화제작. 메를로 중심의 부드럽고 풍성한 자두·초콜릿 풍미.",
-    "where": "이마트"
+    "where": "이마트",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/7971"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1955"
+      }
+    ]
   },
   {
     "id": "b6",
@@ -57,7 +83,13 @@
     "budget": "5만 원 이상",
     "price": "40,000~52,000원",
     "note": "섬세한 체리·라즈베리향과 우아한 산미. 부르고뉴 입문의 교과서.",
-    "where": ""
+    "where": "",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3680"
+      }
+    ]
   },
   {
     "id": "b7",
@@ -72,7 +104,17 @@
     "budget": "3~4만 원대",
     "price": "25,000~30,000원",
     "note": "진한 베리향과 알싸한 후추·향신료 풍미. 구워 먹는 한국식 고기와 환상 궁합.",
-    "where": "이마트, 트레이더스"
+    "where": "이마트, 트레이더스",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/11977"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/137"
+      }
+    ]
   },
   {
     "id": "b9",
@@ -87,7 +129,17 @@
     "budget": "1~2만 원대",
     "price": "9,000~15,000원",
     "note": "편의점·마트 1위 데일리 레드. 직관적이고 묵직한 신대륙 가성비의 대명사.",
-    "where": "코스트코, CU"
+    "where": "코스트코, CU",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/11944"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/12"
+      }
+    ]
   },
   {
     "id": "b10",
@@ -102,7 +154,17 @@
     "budget": "3~4만 원대",
     "price": "27,000~39,000원",
     "note": "한국 국민 레드 와인. 부드러운 탄닌과 진한 블랙커런트·바닐라 오크향.",
-    "where": "CU"
+    "where": "CU",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/4390"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/74"
+      }
+    ]
   },
   {
     "id": "b11",
@@ -117,7 +179,17 @@
     "budget": "1~2만 원대",
     "price": "10,000~15,000원",
     "note": "달콤한 베리 잼 같은 과실미와 부드러운 목넘김. 가벼운 고기 파티용.",
-    "where": "코스트코, 이마트, CU"
+    "where": "코스트코, 이마트, CU",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/4028"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/2"
+      }
+    ]
   },
   {
     "id": "b12",
@@ -132,7 +204,17 @@
     "budget": "5만 원 이상",
     "price": "42,000~62,000원",
     "note": "오크를 쓰지 않아 맑고 쨍한 미네랄리티가 돋보이는 생굴·흰살생선 회 짝꿍.",
-    "where": "이마트, 트레이더스"
+    "where": "이마트, 트레이더스",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3682"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1215"
+      }
+    ]
   },
   {
     "id": "b14",
@@ -147,7 +229,13 @@
     "budget": "5만 원 이상",
     "price": "65,000~78,000원",
     "note": "뉴질랜드보다 차분하고 기품 있는 미네랄리티를 지닌 소비뇽 블랑의 원조.",
-    "where": ""
+    "where": "",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5470"
+      }
+    ]
   },
   {
     "id": "b15",
@@ -162,7 +250,17 @@
     "budget": "3~4만 원대",
     "price": "32,000~45,000원",
     "note": "달지 않고 드라이하며 깔끔한 산미. 해물찜·보쌈·한식 상차림과 완벽 조화.",
-    "where": ""
+    "where": "",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5274"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1686"
+      }
+    ]
   },
   {
     "id": "b16",
@@ -177,7 +275,17 @@
     "budget": "3~4만 원대",
     "price": "22,000~32,000원",
     "note": "자몽·패션후르츠 향이 폭발하는 한국인 최애 뉴질랜드 소비뇽 블랑.",
-    "where": "와인앤모어"
+    "where": "와인앤모어",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/4114"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/631"
+      }
+    ]
   },
   {
     "id": "b18",
@@ -192,7 +300,17 @@
     "budget": "3~4만 원대",
     "price": "28,000~38,000원",
     "note": "미국 판매 1위 샤르도네. 오크 숙성 특유의 고소한 버터·바닐라 풍미.",
-    "where": "코스트코"
+    "where": "코스트코",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5249"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/65"
+      }
+    ]
   },
   {
     "id": "b19",
@@ -207,7 +325,17 @@
     "budget": "5만 원 이상",
     "price": "60,000~96,000원",
     "note": "축하의 아이콘. 구운 브리오슈 향과 섬세한 기포를 지닌 정통 샴페인.",
-    "where": "이마트, 트레이더스"
+    "where": "이마트, 트레이더스",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/4216"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1256"
+      }
+    ]
   },
   {
     "id": "b20",
@@ -222,7 +350,13 @@
     "budget": "3~4만 원대",
     "price": "32,000~39,000원",
     "note": "샴페인과 동일한 전통 방식으로 만든 '가성비 샴페인'의 대명사.",
-    "where": ""
+    "where": "",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5235"
+      }
+    ]
   },
   {
     "id": "b21",
@@ -237,7 +371,13 @@
     "budget": "3~4만 원대",
     "price": "24,000~30,000원",
     "note": "달지 않고 청량한 탄산감과 청사과 향. 피크닉·식전주 베스트셀러.",
-    "where": ""
+    "where": "",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/16925"
+      }
+    ]
   },
   {
     "id": "b22",
@@ -252,7 +392,13 @@
     "budget": "1~2만 원대",
     "price": "18,000~24,000원",
     "note": "도수 5%의 달콤한 복숭아·꽃향기. 술이 약한 와인 입문자 1순위.",
-    "where": "이마트24"
+    "where": "이마트24",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5217"
+      }
+    ]
   },
   {
     "id": "b23",
@@ -267,7 +413,13 @@
     "budget": "1~2만 원대",
     "price": "20,000~26,000원",
     "note": "기분 좋은 단맛과 짜릿한 산미. 떡볶이·매운 닭발을 달래주는 치트키.",
-    "where": "전문 와인샵"
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/24512"
+      }
+    ]
   },
   {
     "id": "b24",
@@ -282,7 +434,13 @@
     "budget": "3~4만 원대",
     "price": "21,000~29,000원",
     "note": "영롱한 핑크빛과 딸기·수박향. 달콤새콤해 한식·피크닉에 제격인 로제.",
-    "where": "전문 와인샵"
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/11534"
+      }
+    ]
   },
   {
     "id": "e1",
@@ -297,7 +455,17 @@
     "budget": "15만 원 이상",
     "price": "185,000~300,000원",
     "note": "뽀이약 '슈퍼 세컨드'급 그랑크뤼. 웅장한 까시스·삼나무향과 압도적 구조감.",
-    "where": "이마트, 코스트코, 전문 와인샵"
+    "where": "이마트, 코스트코, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/11613"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1360"
+      }
+    ]
   },
   {
     "id": "e2",
@@ -312,7 +480,13 @@
     "budget": "10~15만 원대",
     "price": "110,000~145,000원",
     "note": "생쥘리앙 3등급 그랑크뤼. 정교한 탄닌과 우아한 밸런스를 자랑하는 정통 메독.",
-    "where": "와인앤모어"
+    "where": "와인앤모어",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/11756"
+      }
+    ]
   },
   {
     "id": "e4",
@@ -327,7 +501,17 @@
     "budget": "15만 원 이상",
     "price": "230,000~470,000원",
     "note": "샤넬 가문 소유의 생떼밀리옹 프리미에 그랑크뤼 클라쎄 B. 실크처럼 관능적인 우아함.",
-    "where": "이마트, 전문 와인샵"
+    "where": "이마트, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/27792"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1909"
+      }
+    ]
   },
   {
     "id": "e10",
@@ -357,7 +541,21 @@
     "budget": "5~10만 원대",
     "price": "40,000~65,000원",
     "note": "나파 밸리 카베르네의 교과서. 진한 블랙베리, 모카, 다크초콜릿의 풍만한 바디감.",
-    "where": "이마트, 세븐일레븐"
+    "where": "이마트, 세븐일레븐",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3752"
+      },
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/10169"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/268"
+      }
+    ]
   },
   {
     "id": "e13",
@@ -372,7 +570,13 @@
     "budget": "10~15만 원대",
     "price": "100,000~140,000원",
     "note": "부싯돌과 굴 껍데기의 짭조름한 미네랄리티가 정점에 달한 프리미에 크뤼 샤블리.",
-    "where": "백화점, 와인앤모어"
+    "where": "백화점, 와인앤모어",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/26333"
+      }
+    ]
   },
   {
     "id": "e14",
@@ -387,7 +591,13 @@
     "budget": "15만 원 이상",
     "price": "180,000~270,000원",
     "note": "화이트의 신 르플레브의 바이오다이내믹 샤르도네. 견과류와 시트러스의 순수한 긴장감.",
-    "where": "전문 와인샵"
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/15966"
+      }
+    ]
   },
   {
     "id": "e18",
@@ -402,7 +612,21 @@
     "budget": "15만 원 이상",
     "price": "145,000~190,000원",
     "note": "나파 밸리 컬트 화이트의 상징. 헤이즐넛, 무화과, 크리미한 오크 터치의 황홀한 조화.",
-    "where": "이마트, 전문 와인샵"
+    "where": "이마트, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/4749"
+      },
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/22063"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1283"
+      }
+    ]
   },
   {
     "id": "e19",
@@ -447,7 +671,13 @@
     "budget": "5~10만 원대",
     "price": "75,000~95,000원",
     "note": "프로방스 로제의 제왕. 드라이하고 짭조름한 미네랄리티와 백도·자몽의 우아한 여운.",
-    "where": "전문 와인샵"
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/30969"
+      }
+    ]
   },
   {
     "id": "e23",
@@ -462,7 +692,17 @@
     "budget": "5~10만 원대",
     "price": "90,000~105,000원",
     "note": "이켐 바로 옆 소테른 1등급 귀부와인. 살구 잼, 꿀, 사프란의 황금빛 농축미와 블루치즈 궁합.",
-    "where": "이마트"
+    "where": "이마트",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/38549"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1891"
+      }
+    ]
   },
   {
     "id": "b25",
@@ -477,7 +717,17 @@
     "budget": "1~2만 원대",
     "price": "12,000~16,000원",
     "note": "5%대 낮은 도수에 아카시아 향과 꿀, 배 풍미가 어우러진 은은한 단맛. 과일과 디저트에 부담 없이 곁들이기 좋다.",
-    "where": "와인앤모어"
+    "where": "와인앤모어",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5218"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/96"
+      }
+    ]
   },
   {
     "id": "b26",
@@ -492,7 +742,21 @@
     "budget": "3~4만 원대",
     "price": "22,000~34,000원",
     "note": "아르헨티나 말벡의 대표주자. 블루베리·자두에 초콜릿·바닐라 오크향, 부드러운 타닌.",
-    "where": "이마트, 코스트코"
+    "where": "이마트, 코스트코",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3712"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/530"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=140651"
+      }
+    ]
   },
   {
     "id": "b27",
@@ -507,7 +771,21 @@
     "budget": "3~4만 원대",
     "price": "31,000~50,000원",
     "note": "산지오베제 중심의 키안티 클라시코. 체리·붉은 과일에 후추·시나몬 향, 긴 여운.",
-    "where": "GS25, 세븐일레븐"
+    "where": "GS25, 세븐일레븐",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3700"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/358"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=158491"
+      }
+    ]
   },
   {
     "id": "b28",
@@ -522,7 +800,21 @@
     "budget": "1~2만 원대",
     "price": "15,000~20,000원",
     "note": "말벡 100%의 가성비 레드. 블랙 체리·자두에 바닐라·오크 향. 스테이크·바비큐와 잘 맞음.",
-    "where": "이마트"
+    "where": "이마트",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/4873"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/59"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=137443"
+      }
+    ]
   },
   {
     "id": "b29",
@@ -537,7 +829,21 @@
     "budget": "1~2만 원대",
     "price": "13,000~18,000원",
     "note": "라즈베리·블랙베리 잼 같은 과실향에 스파이시한 민트 터치. 부담 없이 즐기는 카베르네.",
-    "where": "세븐일레븐"
+    "where": "세븐일레븐",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/24244"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/553"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=150881"
+      }
+    ]
   },
   {
     "id": "b30",
@@ -552,7 +858,21 @@
     "budget": "3~4만 원대",
     "price": "24,000~40,000원",
     "note": "자두·블랙베리 같은 검은 과일에 초콜릿·바닐라 오크향. 바디감 묵직한 블렌드.",
-    "where": "이마트, GS25"
+    "where": "이마트, GS25",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/9626"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/960"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=181939"
+      }
+    ]
   },
   {
     "id": "b31",
@@ -567,7 +887,21 @@
     "budget": "3~4만 원대",
     "price": "28,000~40,000원",
     "note": "라즈베리·체리 향에 블루베리 풍미. 단단한 구조감과 긴 여운의 칠레 카베르네.",
-    "where": "코스트코, 트레이더스, 세븐일레븐"
+    "where": "코스트코, 트레이더스, 세븐일레븐",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5033"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/76"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=137426"
+      }
+    ]
   },
   {
     "id": "b32",
@@ -582,7 +916,21 @@
     "budget": "3~4만 원대",
     "price": "31,000~49,000원",
     "note": "도수 16%의 진하고 풍만한 쉬라즈. 블랙베리·모카·초콜릿 풍미. 양념 고기·바비큐용.",
-    "where": "이마트, 트레이더스, 롯데마트, 세븐일레븐"
+    "where": "이마트, 트레이더스, 롯데마트, 세븐일레븐",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5842"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1029"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=155145"
+      }
+    ]
   },
   {
     "id": "b33",
@@ -597,7 +945,21 @@
     "budget": "3~4만 원대",
     "price": "34,000~50,000원",
     "note": "블랙베리·초콜릿에 넛맥의 고소함. 부드러운 질감의 캘리포니아 카베르네 블렌드.",
-    "where": "이마트, GS25"
+    "where": "이마트, GS25",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/4100"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/319"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=156743"
+      }
+    ]
   },
   {
     "id": "b34",
@@ -612,7 +974,21 @@
     "budget": "1~2만 원대",
     "price": "13,000~27,000원",
     "note": "샤르도네와 피노 비앙코를 반반 섞은 가벼운 스파클링. 사과·라임·아카시아 향, 도수 11.5%.",
-    "where": "코스트코"
+    "where": "코스트코",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5246"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/68"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=146865"
+      }
+    ]
   },
   {
     "id": "b35",
@@ -627,7 +1003,21 @@
     "budget": "3~4만 원대",
     "price": "24,000~31,000원",
     "note": "프로방스 로제의 대표주자. 복숭아·체리·멜론에 상쾌한 미네랄감. 해산물·샐러드와 어울림.",
-    "where": "코스트코"
+    "where": "코스트코",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/pickup/products/6205/detail/"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1412"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=153508"
+      }
+    ]
   },
   {
     "id": "e24",
@@ -642,6 +1032,16 @@
     "budget": "5~10만 원대",
     "price": "59,000~80,000원",
     "note": "살구·향신료 향에 열대과일·라임·자몽의 맛. 달콤함과 산미가 균형을 이루는 귀부 와인으로 블루 치즈와 어울림. 250ml 소용량.",
-    "where": "와인픽스 청담점"
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5716"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=148076"
+      }
+    ]
   }
 ]

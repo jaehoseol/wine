@@ -13,8 +13,9 @@ export async function loadWines() {
   loadWarnings = [];
   const res = await fetch('./wines.json', { cache: 'no-cache' });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const { wines: ok, errors } = validateWines(await res.json());
+  const { wines: ok, errors, warnings } = validateWines(await res.json());
   if (errors.length) loadWarnings.push(`wines.json 에서 ${errors.length}건을 제외했습니다. (${errors[0]})`);
+  if (warnings.length) console.warn('wines.json 출처 경고:', warnings);
   wines = ok;
   return wines;
 }

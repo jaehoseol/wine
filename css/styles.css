@@ -346,6 +346,23 @@ header {
   font-weight: 600;
 }
 
+.wine-sources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin-top: 4px;
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+.wine-sources a {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 3px 0;
+}
+
 .guide-section {
   max-width: 1520px;
   margin: 26px auto 0;
