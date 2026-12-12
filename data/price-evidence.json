@@ -21,18 +21,6 @@
    ],
    "where_basis": "최근 12개월 도토리와인 행·데일리샷 체인 판매처 근거 없음 → where 를 비움"
   },
-  "b2": {
-   "idataground": [
-    {
-     "wine_id": 1075,
-     "name": "Chateau Larose-Trintaudon 샤또 라로즈 트랑토돈 오 메독 Chateau Larose-Trintaudon Haut-Medoc",
-     "avg": 44800,
-     "min": 39800,
-     "max": 49800,
-     "recent_12m": []
-    }
-   ]
-  },
   "b3": {
    "dailyshot": [
     {
@@ -1309,6 +1297,18 @@
     }
    ],
    "where_basis": "데일리샷 대표 판매처가 개별 매장이라 where 에 쓰지 않음"
+  },
+  "e10": {
+   "list_price_only": "데일리샷 검색 목록: 막셀 라피에르 모르공 2025 62,000원, 2023 73,900원(해외직구). 상품 페이지는 열지 못함",
+   "where_basis": "판매처 근거 없음 → where 를 비움"
+  },
+  "e19": {
+   "list_price_only": "데일리샷 인기 상품 목록: 섹션 94 소비뇽 블랑 56,000~59,000원. 상품 페이지는 찾지 못함",
+   "where_basis": "판매처 근거 없음 → where 를 비움"
+  },
+  "e20": {
+   "list_price_only": "데일리샷 인기 상품 목록: 빌까르 살몽 브뤼 로제 149,000원. 상품 페이지는 찾지 못함",
+   "where_basis": "판매처 근거 없음 → where 를 비움"
   }
  }
 }
