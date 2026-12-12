@@ -112,7 +112,7 @@ function wineCard(w, matched) {
       h('div', { class: 'wine-note' }, w.note),
       h('div', { class: 'wine-foot' },
         h('span', {}, `💰 ${w.price || w.budget}`),
-        h('span', {}, `📍 ${w.where || '와인샵'}`),
+        w.where && h('span', {}, `📍 ${w.where}`),   // 판매처가 확인되지 않은 와인은 표시하지 않는다
       ),
     ),
   );
