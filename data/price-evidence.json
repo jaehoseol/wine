@@ -546,7 +546,8 @@
    "dailyshot": [
     {
      "item": 24512,
-     "price": 19800
+     "price": 19800,
+     "vintage": 2022
     }
    ],
    "where_basis": "데일리샷 대표 판매처: 와인마트(전문 와인샵) 1곳 → 개별 매장이라 where 에는 '데일리샷'(구매 가능한 곳)으로 표기"
@@ -645,10 +646,21 @@
    "dailyshot": [
     {
      "item": 11756,
-     "price": 125000
+     "price": 125000,
+     "vintage": 2009
+    },
+    {
+     "item": 30185,
+     "price": 139000,
+     "vintage": 2014
+    },
+    {
+     "item": 30186,
+     "price": 139000,
+     "vintage": 2017
     }
    ],
-   "where_basis": "데일리샷 대표 판매처: 와인앤모어"
+   "where_basis": "데일리샷 대표 판매처: 와인앤모어 / 다른 빈티지(2014, 2017) 상품 페이지를 직접 열어 가격 범위에 반영"
   },
   "e4": {
    "dailyshot": [
@@ -741,7 +753,8 @@
    "dailyshot": [
     {
      "item": 15966,
-     "price": 270000
+     "price": 270000,
+     "vintage": 2023
     }
    ],
    "where_basis": "데일리샷 대표 판매처: 와인샵(와인숲) → 개별 매장이라 where 에는 '데일리샷'(구매 가능한 곳)으로 표기"
@@ -751,11 +764,13 @@
     {
      "item": 4749,
      "price": 146900,
-     "list_price": 209000
+     "list_price": 209000,
+     "vintage": 2024
     },
     {
      "item": 22063,
-     "price": 185000
+     "price": 185000,
+     "vintage": 2022
     }
    ],
    "idataground": [
@@ -802,7 +817,8 @@
    "dailyshot": [
     {
      "item": 38549,
-     "price": 92900
+     "price": 92900,
+     "vintage": 2013
     }
    ],
    "idataground": [
