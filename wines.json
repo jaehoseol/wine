@@ -359,27 +359,6 @@
     ]
   },
   {
-    "id": "b21",
-    "level": "beginner",
-    "name": "미오네또 프로세코 DOC 브뤼",
-    "en": "Mionetto Prosecco DOC Brut",
-    "type": "스파클링",
-    "grape": "글레라",
-    "region": "뉴질랜드·이탈리아·독일",
-    "food": "치킨·튀김·피자",
-    "mood": "화창한 낮·피크닉",
-    "budget": "3~4만 원대",
-    "price": "28,900~39,000원",
-    "note": "달지 않고 청량한 탄산감과 청사과 향. 피크닉·식전주 베스트셀러.",
-    "where": "",
-    "sources": [
-      {
-        "name": "데일리샷",
-        "url": "https://dailyshot.co/m/item/16925"
-      }
-    ]
-  },
-  {
     "id": "b22",
     "level": "beginner",
     "name": "빌라엠 (Villa M)",
