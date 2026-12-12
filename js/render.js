@@ -114,7 +114,23 @@ function wineCard(w, matched) {
         h('span', {}, `💰 ${w.price || w.budget}`),
         w.where && h('span', {}, `📍 ${w.where}`),   // 판매처가 확인되지 않은 와인은 표시하지 않는다
       ),
+      sourceLinks(w.sources),
     ),
+  );
+}
+
+// 출처 링크. 주소는 schema.js 가 허용 호스트의 https 만 통과시킨다.
+// 카드 클릭(고정/해제)이 같이 일어나지 않도록 전파를 막는다.
+function sourceLinks(sources) {
+  if (!sources?.length) return null;
+  return h('div', { class: 'wine-sources' },
+    h('span', {}, '출처'),
+    sources.map(s => h('a', {
+      href: s.url,
+      target: '_blank',
+      rel: 'noopener noreferrer',
+      onclick: (e) => e.stopPropagation(),
+    }, s.name)),
   );
 }
 
