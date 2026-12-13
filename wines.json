@@ -1030,5 +1030,30 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=148076"
       }
     ]
+  },
+  {
+    "id": "b36",
+    "level": "beginner",
+    "name": "로쉐 마제 그르나슈 쌩쏘 로제",
+    "en": "Roche Mazet Grenache Cinsault Rosé",
+    "type": "로제",
+    "grape": "그르나슈, 쌩쏘",
+    "region": "프랑스 (랑그독 루씨용)",
+    "food": "해산물·회·초밥",
+    "mood": "화창한 낮·피크닉",
+    "budget": "1~2만 원대",
+    "price": "12,900~14,900원",
+    "note": "석류·살구·딸기 향에 복숭아·사과·시트러스의 맛이 나는 상큼한 로제. 생선구이나 가벼운 핑거푸드와 무난하게 어울림.",
+    "where": "CU, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/14129"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=167717"
+      }
+    ]
   }
 ]
