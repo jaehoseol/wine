@@ -1055,5 +1055,30 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=167717"
       }
     ]
+  },
+  {
+    "id": "b37",
+    "level": "beginner",
+    "name": "오이스터 베이 소비뇽 블랑",
+    "en": "Oyster Bay Sauvignon Blanc",
+    "type": "화이트",
+    "grape": "소비뇽 블랑",
+    "region": "뉴질랜드 (말보로)",
+    "food": "해산물·회·초밥",
+    "mood": "화창한 낮·피크닉",
+    "budget": "3~4만 원대",
+    "price": "27,900원",
+    "note": "열대과일·자몽·레몬 향에 풋사과·멜론·파인애플의 맛이 나는 상큼한 화이트. 초밥이나 굴 같은 해산물과 잘 어울림.",
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3687"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=159028"
+      }
+    ]
   }
 ]
