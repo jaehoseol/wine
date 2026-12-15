@@ -1080,5 +1080,30 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=159028"
       }
     ]
+  },
+  {
+    "id": "b38",
+    "level": "beginner",
+    "name": "프레시넷 꼬든 네그로 까바 브뤼",
+    "en": "Freixenet Cordon Negro Cava Brut",
+    "type": "스파클링",
+    "grape": "파렐라다·마카베오·자렐로",
+    "region": "스페인 (페네데스, 까바)",
+    "food": "한식·매운음식",
+    "mood": "혼술·가벼운 저녁",
+    "budget": "1~2만 원대",
+    "price": "19,000원",
+    "note": "꽃·멜론·파인애플·레몬 향에 풋사과·배·복숭아 맛이 나는 가벼운 까바. 탄산이 상쾌해 떡볶이·튀김 같은 분식과도 무난함.",
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/3614"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=150714"
+      }
+    ]
   }
 ]
