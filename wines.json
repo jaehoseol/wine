@@ -1105,5 +1105,30 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=150714"
       }
     ]
+  },
+  {
+    "id": "b39",
+    "level": "beginner",
+    "name": "몬테스 클래식 까베르네 소비뇽",
+    "en": "Montes Classic Cabernet Sauvignon",
+    "type": "레드",
+    "grape": "까베르네 소비뇽·메를로",
+    "region": "칠레 (콜차구아 밸리)",
+    "food": "삼겹살·양념육",
+    "mood": "비 오는 날·쌀쌀한 밤",
+    "budget": "1~2만 원대",
+    "price": "18,700~19,900원",
+    "note": "붉은 과일·블랙베리 향에 가벼운 오크·바닐라·초콜릿 느낌이 나고 타닌이 부드러운 칠레 레드.",
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/7257"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=156991"
+      }
+    ]
   }
 ]
