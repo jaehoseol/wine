@@ -1130,5 +1130,34 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=156991"
       }
     ]
+  },
+  {
+    "id": "b40",
+    "level": "beginner",
+    "name": "몬테스 클래식 샤도네이",
+    "en": "Montes Classic Chardonnay",
+    "type": "화이트",
+    "grape": "샤르도네",
+    "region": "칠레 (콜차구아 밸리)",
+    "food": "치킨·튀김·피자",
+    "mood": "화창한 낮·피크닉",
+    "budget": "1~2만 원대",
+    "price": "18,700~22,500원",
+    "note": "부담 없는 가격의 칠레 샤르도네로 치킨 로스트·새우·흰 살 생선과 어울린다. 도수 13~14%.",
+    "where": "CU, 이마트, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/19217"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/61"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=158392"
+      }
+    ]
   }
 ]
