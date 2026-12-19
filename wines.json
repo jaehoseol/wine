@@ -1159,5 +1159,34 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=158392"
       }
     ]
+  },
+  {
+    "id": "b41",
+    "level": "beginner",
+    "name": "코노 수르 비씨클레타 피노 누아",
+    "en": "Cono Sur Bicicleta Pinot Noir",
+    "type": "레드",
+    "grape": "피노 누아",
+    "region": "칠레 (센트럴 밸리)",
+    "food": "치킨·튀김·피자",
+    "mood": "비 오는 날·쌀쌀한 밤",
+    "budget": "1~2만 원대",
+    "price": "9,980~15,800원",
+    "note": "체리·라즈베리·딸기 같은 붉은 과일 향에 부드러운 타닌의 가벼운 피노 누아. 맵지 않은 닭고기·생선·버섯 요리와 어울린다.",
+    "where": "트레이더스, 이마트, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/17204"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/150"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=152279"
+      }
+    ]
   }
 ]
