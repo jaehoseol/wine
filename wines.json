@@ -1246,5 +1246,34 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=162142"
       }
     ]
+  },
+  {
+    "id": "b44",
+    "level": "beginner",
+    "name": "반피 로사 리갈",
+    "en": "Banfi Rosa Regale Brachetto d'Acqui",
+    "type": "스파클링",
+    "grape": "브라케토",
+    "region": "이탈리아 (피에몬테)",
+    "food": "치즈·과일·디저트",
+    "mood": "비 오는 날·쌀쌀한 밤",
+    "budget": "3~4만 원대",
+    "price": "27,860~39,800원",
+    "note": "장미·딸기·초콜릿 향에 딸기잼처럼 새콤달콤한 레드 스파클링. 도수 7~8%로 가볍고, 초콜릿·딸기 케이크와 잘 어울린다.",
+    "where": "이마트, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/8944"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/1841"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=142470"
+      }
+    ]
   }
 ]
