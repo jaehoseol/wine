@@ -1275,5 +1275,34 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=142470"
       }
     ]
+  },
+  {
+    "id": "b45",
+    "level": "beginner",
+    "name": "간치아 모스카토 로제",
+    "en": "Gancia Moscato Rose",
+    "type": "로제",
+    "grape": "모스카토·브라케토",
+    "region": "이탈리아 (피에몬테 아스티)",
+    "food": "치즈·과일·디저트",
+    "mood": "파티·기념일",
+    "budget": "3~4만 원대",
+    "price": "14,800~44,800원",
+    "note": "장미·딸기·배 향에 복숭아처럼 달콤한 로제 스파클링. 도수 7~8%로 가볍고 디저트와 어울린다. 판매처별 가격 차가 커 비교가 필요하다.",
+    "where": "이마트, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/12395"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/2180"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=154020"
+      }
+    ]
   }
 ]
