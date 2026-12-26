@@ -1304,5 +1304,34 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=154020"
       }
     ]
+  },
+  {
+    "id": "b46",
+    "level": "beginner",
+    "name": "샤또 생 미셸 콜럼비아 밸리 리슬링",
+    "en": "Chateau Ste. Michelle Columbia Valley Riesling",
+    "type": "화이트",
+    "grape": "리슬링",
+    "region": "미국 (워싱턴 콜롬비아 밸리)",
+    "food": "한식·매운음식",
+    "mood": "비 오는 날·쌀쌀한 밤",
+    "budget": "3~4만 원대",
+    "price": "28,000~30,000원",
+    "note": "복숭아·배·라임 향에 사과·꿀 같은 맛과 상쾌한 느낌의 화이트. 불고기·떡볶이 같은 한식과 잘 어울린다.",
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/7660"
+      },
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5277"
+      },
+      {
+        "name": "wine21",
+        "url": "https://www.wine21.com/13_search/wine_view.html?Idx=147908"
+      }
+    ]
   }
 ]
