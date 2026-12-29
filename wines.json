@@ -1362,5 +1362,26 @@
         "url": "https://www.wine21.com/13_search/wine_view.html?Idx=148332"
       }
     ]
+  },
+  {
+    "id": "b48",
+    "level": "beginner",
+    "name": "포르투 발도우로 토니 포트",
+    "en": "Porto Valdouro Tawny Port",
+    "type": "디저트",
+    "grape": "포트 블렌드 (투리가 나시오날 등)",
+    "region": "포르투갈 (도우루)",
+    "food": "치즈·과일·디저트",
+    "mood": "파티·기념일",
+    "budget": "1~2만 원대",
+    "price": "19,900~21,900원",
+    "note": "라즈베리·무화과 향에 견과류와 캐러멜 맛, 꿀 같은 달콤한 여운이 남는 포트 와인. 도수가 19~20%로 높아 조금씩 나눠 마시기 좋다.",
+    "where": "CU, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/5549"
+      }
+    ]
   }
 ]
