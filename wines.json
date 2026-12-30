@@ -1383,5 +1383,26 @@
         "url": "https://dailyshot.co/m/item/5549"
       }
     ]
+  },
+  {
+    "id": "b49",
+    "level": "beginner",
+    "name": "슈밋 앤 손 아우스레제",
+    "en": "Schmitt & Soehne Auslese",
+    "type": "화이트",
+    "grape": "리슬링",
+    "region": "독일 (라인헤센)",
+    "food": "한식·매운음식",
+    "mood": "비 오는 날·쌀쌀한 밤",
+    "budget": "3~4만 원대",
+    "price": "31,000원",
+    "note": "살구·천도복숭아·열대 과일 향에 꿀처럼 달콤하고 상큼한 맛이 나는 독일 리슬링. 산미 있는 긴 여운이 남는다.",
+    "where": "데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/18792"
+      }
+    ]
   }
 ]
