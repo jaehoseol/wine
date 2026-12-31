@@ -1404,5 +1404,30 @@
         "url": "https://dailyshot.co/m/item/18792"
       }
     ]
+  },
+  {
+    "id": "b50",
+    "level": "beginner",
+    "name": "디아블로 샤르도네",
+    "en": "Casillero del Diablo Chardonnay",
+    "type": "화이트",
+    "grape": "샤르도네",
+    "region": "칠레 (센트럴 밸리)",
+    "food": "삼겹살·양념육",
+    "mood": "화창한 낮·피크닉",
+    "budget": "1~2만 원대",
+    "price": "8,990~12,900원",
+    "note": "오크·바닐라·복숭아 향에 레몬과 배, 풋사과 맛이 산뜻하고 깔끔한 화이트. 돼지고기 구이에 곁들이기 좋다.",
+    "where": "코스트코, 데일리샷",
+    "sources": [
+      {
+        "name": "데일리샷",
+        "url": "https://dailyshot.co/m/item/11040"
+      },
+      {
+        "name": "도토리와인",
+        "url": "https://idataground.com/wine/199"
+      }
+    ]
   }
 ]
